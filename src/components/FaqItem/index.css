@@ -1,0 +1,33 @@
+/* Write your code here. */
+
+.list-card {
+  width: 100%;
+  border: 1px solid #d7dae6;
+  padding: 10px;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+img {
+  width: 20px;
+  background-color: #ffffff;
+}
+
+.img-button {
+  background: transparent;
+  border: 0;
+}
+
+.question-text {
+  font-size: 25px;
+  color: #52606d;
+}
+
+.answer-text {
+  color: #9aa5b1;
+}

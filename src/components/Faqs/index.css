@@ -1,0 +1,21 @@
+/* Write your code here. */
+.bg-container {
+  background-color: #f1f5f8;
+  padding: 50px;
+}
+
+.faqs-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.main-heading {
+  text-align: center;
+  color: #cb8805;
+  font-size: 50px;
+}
+
+.faqs-list {
+  list-style: none;
+}
